@@ -1,0 +1,129 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+:root {
+    --bg: #ffffff;
+    --text: #171717;
+    --muted: #171717d8;
+    --btn-bg: linear-gradient(to bottom, #15171D 0%, #5F6883 100%);
+    --btn-color: #ffffff;
+}
+
+body.dark {
+    --bg: #0b0c10;
+    --text: #ffffff;
+    --muted: rgba(255,255,255,0.85);
+    --btn-bg: linear-gradient(to bottom, #2b2f36 0%, #6f7587 100%);
+    --btn-color: #ffffff;
+}
+
+/* Universal settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Instrument Serif", serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: background 240ms ease, color 240ms ease;
+}
+
+/* Navbar */
+a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 64px;
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo p {
+    font-size: 17px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.link-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-right: -38px;
+}
+
+#dark-mode-btn {
+    padding: 14px 20px;
+    border-radius: 8px;
+    background: var(--btn-bg);
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    color: var(--btn-color);
+    box-shadow: inset 0px 0.5px 0px rgba(255, 255, 255, 0.32);
+    box-shadow: inset 0px -1.5px 0px rgba(255, 255, 255, 0.32);
+    cursor: pointer;
+    transition: background 240ms ease, color 240ms ease;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+h1 {
+    font-size: 74px;
+    line-height: 84px;
+    font-weight: 500;
+    margin-top: 80px;
+    margin-bottom: 16px;
+    width: 900px;
+    color: var(--text);
+}
+
+p {
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    letter-spacing: -2%;
+    color: var(--muted);
+    font-weight: 500;
+    margin-top: 6px;
+    margin-bottom: 24px;
+}
+
+.hero-img img {
+    width: 100%;
+    height: auto;
+    margin-top: 0px;
+    margin-bottom: 80px;
+}
